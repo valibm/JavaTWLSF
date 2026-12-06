@@ -32,4 +32,9 @@ public class Student {
     public void setGrade(byte grade) {
         this.grade = grade;
     }
+
+    public void displayInfo() {
+        System.out.println("Student ID: " + studentID
+        + "\nStudent Name: " + fullName + "\nStudent grade: " + grade);
+    }
 }
