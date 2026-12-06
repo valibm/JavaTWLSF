@@ -37,4 +37,8 @@ public class Student {
         System.out.println("Student ID: " + studentID
         + "\nStudent Name: " + fullName + "\nStudent grade: " + grade);
     }
+
+    public void updateGrade(byte grade) {
+        this.grade = grade;
+    }
 }
