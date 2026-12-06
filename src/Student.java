@@ -1,10 +1,10 @@
 public class Student {
     private int studentID;
-    private String fullName;
+    private String name;
     private byte grade;
 
-    public Student(int studentID, String fullName, byte grade) {
-        this.fullName = fullName;
+    public Student(int studentID, String name, byte grade) {
+        this.name = name;
         this.studentID = studentID;
         this.grade = grade;
     }
@@ -18,11 +18,11 @@ public class Student {
     }
 
     public String getFullName() {
-        return fullName;
+        return name;
     }
 
-    public void setFullName(String fullName) {
-        this.fullName = fullName;
+    public void setFullName(String name) {
+        this.name = name;
     }
 
     public byte getGrade() {
@@ -35,7 +35,7 @@ public class Student {
 
     public void displayInfo() {
         System.out.println("Student ID: " + studentID
-        + "\nStudent Name: " + fullName + "\nStudent grade: " + grade);
+        + "\nStudent Name: " + name + "\nStudent grade: " + grade);
     }
 
     public void updateGrade(byte grade) {
