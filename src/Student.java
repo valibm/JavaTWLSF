@@ -35,15 +35,15 @@ public class Student {
 
     public void displayInfo() {
         System.out.println("Student ID: " + studentID
-        + "\nStudent Name: " + name + "\nStudent grade: " + grade);
+        + "\nStudent Name: " + name + "\nStudent grade: " + grade + "\n");
     }
 
     public void updateGrade(byte grade) {
         this.grade = grade;
     }
 
-    public String hasPassed(Student student) {
-        if (student.grade >= 50) {
+    public String hasPassed() {
+        if (this.grade >= 50) {
             return "Passed";
         } else {
             return "Failed";
