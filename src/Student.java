@@ -41,4 +41,12 @@ public class Student {
     public void updateGrade(byte grade) {
         this.grade = grade;
     }
+
+    public String hasPassed(Student student) {
+        if (student.grade >= 50) {
+            return "Passed";
+        } else {
+            return "Failed";
+        }
+    }
 }
