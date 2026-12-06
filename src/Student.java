@@ -49,4 +49,20 @@ public class Student {
             return "Failed";
         }
     }
+
+    public char getGradeLetter() {
+        if (this.grade > 90 && this.grade <= 100) {
+            return 'A';
+        } else if (this.grade > 80 && this.grade <= 90) {
+            return 'B';
+        } else if (this.grade > 70 && this.grade <= 80) {
+            return 'C';
+        } else if (this.grade > 60 && this.grade <= 70) {
+            return 'D';
+        } else if (this.grade > 50 && this.grade <= 60) {
+            return 'E';
+        } else {
+            return 'F';
+        }
+    }
 }
